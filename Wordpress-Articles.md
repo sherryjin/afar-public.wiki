@@ -70,7 +70,7 @@ This is the magazine issue that will be shown along with the author and the date
 
 ![](http://i.imgur.com/QghIsj9.png)
 
-Enter this field to get the magazine issue. This is case sensitive too. You can get it from the drop down menu
+Enter this field to get the magazine issue. This is case sensitive too. You can get it from the drop down menu. Use the format: \[\[_full_month_\]\] \[\[_4_digit_year_\]\] (as in: **SEPTEMBER 2025**)
 
 ## Author
 
