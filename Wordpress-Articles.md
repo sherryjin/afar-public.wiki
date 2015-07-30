@@ -35,7 +35,7 @@ Click on the image in the wordpress editor, and hit the pencil button.
 
 ![](http://i.imgur.com/FKyId16.png)
 
-The caption goes in the "Caption" field.
+The caption goes in the "Alternative Text" field.
 
 The attribution goes in the "Image Title Attribute" under "Advanced Options".
 
