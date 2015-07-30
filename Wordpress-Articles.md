@@ -39,7 +39,7 @@ The caption goes in the "Alternative Text" field.
 
 The attribution goes in the "Image Title Attribute" under "Advanced Options".
 
-![](http://i.imgur.com/aaHzDff.png)
+![](http://i.imgur.com/j95YNK8.jpg)
 
 ## Subheader
 
