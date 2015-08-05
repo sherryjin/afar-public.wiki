@@ -15,9 +15,12 @@ However, for the following items, you will have to mark up your article with ext
 
 The image used for the header on the afar.com magazine page is always the first image in the wordpress article. 
 
-It is highly recommended that the header image, the first image in the wordpress article, be of width 1040px. As such, you should choose pictures that are at least 1040 wide. You can scale down images when you upload them to wordpress.
+For all stories that we've shot, the first image in the wordpress article should be of width 1040px. 
+For all else, the header image should be 642px wide. 
 
-If you select the desired image after you have uploaded it to the Media Library in wordpress, there will be a link on the right sidebar to "Edit Image." 
+It's best to size the image before you upload it. 
+
+Alternatively, to size in Wordpress, select the desired image after you have uploaded it to the Media Library, and click the link on the right sidebar to "Edit Image." 
 
 ![](http://i.imgur.com/NJrVRlo.png)
 
@@ -37,7 +40,7 @@ Click on the image in the wordpress editor, and hit the pencil button.
 
 The caption goes in the "Alternative Text" field. **IMPORTANT: Most images already have alternative texts, make sure you override this field or make it blank if you don't want it showing up.**
 
-The attribution goes in the "Image Title Attribute" under "Advanced Options".
+The attribution goes in the "Image Title Attribute" under "Advanced Options."
 
 ![](http://i.imgur.com/j95YNK8.jpg)
 
