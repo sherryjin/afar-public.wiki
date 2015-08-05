@@ -20,16 +20,6 @@ For all else, the header image should be 642px wide.
 
 It's best to size the image before you upload it. Images that are too large will not import.
 
-Alternatively, to size in Wordpress, select the desired image after you have uploaded it to the Media Library, and click the link on the right sidebar to "Edit Image." 
-
-![](http://i.imgur.com/NJrVRlo.png)
-
-If you then enter "1040" into the second field (the width), it will automatically scale the first field (the height) to maintain the aspect ratio of the original picture. 
-
-![](http://i.imgur.com/9WQ8S26.png)
-
-Click "Scale" to make it permanent (this will change the actual size of the photo in the media library, so that whenever you use it in an article after this change, it will display at the new size). If the picture then looks weird, you may have to edit the photo to be more appropriate for a 5:3 aspect ratio.  
-
 ## Image Caption and Attribution
 
 All images in wordpress, including the header image, can now have individual captions and attributions (by-lines).
