@@ -18,7 +18,7 @@ The image used for the header on the afar.com magazine page is always the first 
 For all stories that we've shot, the first image in the wordpress article should be of width 1040px. 
 For all else, the header image should be 642px wide. 
 
-It's best to size the image before you upload it. 
+It's best to size the image before you upload it. Images that are too large will not import.
 
 Alternatively, to size in Wordpress, select the desired image after you have uploaded it to the Media Library, and click the link on the right sidebar to "Edit Image." 
 
