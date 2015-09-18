@@ -12,6 +12,7 @@ Select the word or phrase you want the line break to appear before, and press th
 
 e.g. "Before. After". I want the line break to appear after "Before." and after "After". I select "After" and press the line break tool.
 
-Before
+Before  
+
 After
 
