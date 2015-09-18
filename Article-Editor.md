@@ -16,7 +16,7 @@ e.g.
 
 I want the line break to appear after "Before." and after "After". I select "After" and press the line break tool. It will now appear like this:
 
-Before the break. 
+Before the break.    
 After the break.
 
 # Images
