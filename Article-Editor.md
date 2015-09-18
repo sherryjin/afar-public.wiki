@@ -1,3 +1,7 @@
+# Sample Post
+
+http://staging.afar.com/magazine/we-the-people
+
 # Links in Photos Attribution
 
 Put the link in the photo attribution, alongside the text that you want to use as the text for the link:
