@@ -10,10 +10,14 @@ The editor will turn this into a link.
 
 Select the word or phrase you want the line break to appear before, and press the line-break icon on the edit bar. 
 
-e.g. "Before. After". I want the line break to appear after "Before." and after "After". I select "After" and press the line break tool. It will now appear like this:
+e.g. 
 
-Before     
-After
+"Before the break. After the break". 
+
+I want the line break to appear after "Before." and after "After". I select "After" and press the line break tool. It will now appear like this:
+
+Before the break. 
+After the break.
 
 # Images
 
